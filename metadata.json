@@ -1,0 +1,7 @@
+{
+  "name": "OSSYSTEM",
+  "description": "Aplicativo para motoristas reportarem problemas veiculares com análise de IA e painel de gestão para a empresa.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
